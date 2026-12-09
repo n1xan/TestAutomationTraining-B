@@ -14,6 +14,8 @@
         <module>03-GenericPageObjects</module>
         <module>04-LambdaExpressions</module>
         <module>05-DataDrivenTests</module>
+        <module>06-ReflectionAPI</module>
+        <module>07-StableLocators</module>
     </modules>
 
     <properties>
